@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="What's on in Segovia: festivities, festivals and events all year round.">
+  <title>Events | Discover Segovia</title>
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <a href="#content" class="sr-only">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="" width="44" height="44">
+        <span>Discover Segovia</span>
+      </a>
+      <nav class="main-menu" aria-label="Main menu">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-menu-list">
+          <span aria-hidden="true">☰</span> Menu
+        </button>
+        <ul id="main-menu-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="history.html">History</a></li>
+          <li><a href="sightseeing.html">Sightseeing</a></li>
+          <li><a href="events.html" aria-current="page">Events</a></li>
+          <li><a href="services.html">Eat &amp; sleep</a></li>
+          <li><a href="living-in-segovia.html">Living in Segovia</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li>Events</li>
+      </ol>
+    </nav>
+
+    <div class="page">
+      <nav class="local-menu" aria-label="On this page">
+        <h2>On this page</h2>
+        <ul>
+          <li><a href="#featured">Featured event</a></li>
+          <li><a href="#calendar">Yearly calendar</a></li>
+          <li><a href="#news">News</a></li>
+        </ul>
+      </nav>
+
+      <main id="content">
+        <h1>Events and what's on</h1>
+
+        <section id="featured">
+          <h2>Featured event</h2>
+          <article>
+            <figure>
+              <img src="img/events/titirimundi.jpg" alt="Puppet show in a square in the old town">
+              <figcaption>Titirimundi fills the city's squares with puppets</figcaption>
+            </figure>
+            <h3>Titirimundi, International Puppet Festival</h3>
+            <p>
+              <time datetime="2027-05">May 2027</time>. Companies from all over the world perform
+              in streets, courtyards and theatres. <mark>Many shows are free.</mark>
+            </p>
+          </article>
+        </section>
+
+        <section id="calendar">
+          <h2>Yearly calendar</h2>
+          <!-- DATA table, not a layout table (Units 2 and 6) -->
+          <div class="table-scroll">
+            <table>
+              <caption>Main festivities and events in 2027 (approximate dates)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Month</th>
+                  <th scope="col">Event</th>
+                  <th scope="col">Venue</th>
+                  <th scope="col">Price</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><time datetime="2027-02">February</time></th>
+                  <td>Feast of Saint Agatha</td>
+                  <td>Zamarramala</td>
+                  <td>Free</td>
+                </tr>
+                <tr>
+                  <th scope="row"><time datetime="2027-03">March</time></th>
+                  <td>Holy Week</td>
+                  <td>Old town</td>
+                  <td>Free</td>
+                </tr>
+                <tr>
+                  <th scope="row"><time datetime="2027-05">May</time></th>
+                  <td><mark>Titirimundi</mark></td>
+                  <td>Streets and theatres</td>
+                  <td>Free / ticket</td>
+                </tr>
+                <tr>
+                  <th scope="row" rowspan="2"><time datetime="2027-06">June</time></th>
+                  <td>Saint John and Saint Peter Festivities</td>
+                  <td>All over the city</td>
+                  <td>Free</td>
+                </tr>
+                <tr>
+                  <td>Concerts in the Plaza Mayor</td>
+                  <td>Plaza Mayor</td>
+                  <td>Free</td>
+                </tr>
+                <tr>
+                  <th scope="row"><time datetime="2027-09">September</time></th>
+                  <td>Hay Festival Segovia</td>
+                  <td>Various venues</td>
+                  <td>Ticket</td>
+                </tr>
+                <tr>
+                  <th scope="row"><time datetime="2027-10">October</time></th>
+                  <td colspan="3">[Add another real or invented event here]</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="news">
+          <h2>News</h2>
+          <article>
+            <h3>New lighting for the Aqueduct</h3>
+            <p><time datetime="2026-10-01">1 October 2026</time></p>
+            <p>Imaginary sample news item. Write the text of the news item here.</p>
+          </article>
+          <article>
+            <h3>Night-time guided tour season opens</h3>
+            <p><time datetime="2026-09-15">15 September 2026</time></p>
+            <p>Imaginary sample news item.</p>
+          </article>
+        </section>
+      </main>
+
+      <aside class="sidebar" aria-label="Additional information">
+        <section>
+          <h2>Tickets</h2>
+          <p>Tickets for paid events are sold at the Tourist Office.</p>
+        </section>
+        <section>
+          <h2>Organising an event?</h2>
+          <p><a href="contact.html#contact-form">Write to us</a> and we will add it to the calendar.</p>
+        </section>
+      </aside>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <section>
+        <h2>Discover Segovia</h2>
+        <p>An imaginary presentation of the city made as an academic project.</p>
+      </section>
+      <section>
+        <h2>Navigation</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="history.html">History</a></li>
+          <li><a href="sightseeing.html">Sightseeing</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="services.html">Eat &amp; sleep</a></li>
+          <li><a href="living-in-segovia.html">Living in Segovia</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Tourist Office</h2>
+        <address>
+          Plaza del Azoguejo, 1<br>
+          40001 Segovia<br>
+          <a href="tel:+34921000000">921 000 000</a>
+        </address>
+      </section>
+      <p class="credits">&copy; 2026 Team [names] · ITW Project · Image credits in the README</p>
+    </div>
+  </footer>
+</body>
+</html>

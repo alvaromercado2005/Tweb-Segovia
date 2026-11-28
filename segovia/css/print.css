@@ -1,0 +1,59 @@
+/* =========================================================
+   print.css – print styles (Unit 8: @media print)
+   Linked with media="print" in the <head>.
+   ========================================================= */
+
+@page {
+  size: A4;
+  margin: 2cm;
+}
+
+body {
+  font-family: Georgia, serif;
+  font-size: 11pt;
+  color: #000;
+  background: #fff;
+}
+
+/* Hide whatever is not useful on paper */
+.site-header,
+.local-menu,
+.sidebar,
+.breadcrumbs,
+.site-footer,
+.sr-only,
+form,
+.map,
+.gallery {
+  display: none;
+}
+
+.page {
+  display: block;
+}
+
+main {
+  box-shadow: none;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  color: #000;
+  break-after: avoid;
+}
+
+section,
+figure,
+table {
+  break-inside: avoid;
+}
+
+img {
+  max-width: 60%;
+}
+
+/* Show the address of external links */
+main a[href^="http"]::after {
+  content: " (" attr(href) ")";
+  font-size: 0.85em;
+}

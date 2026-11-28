@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Segovia: monuments, history, events and services in the city of the Aqueduct.">
+  <title>Discover Segovia | Home</title>
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <!-- Google Fonts (Unit 3: external fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <!-- Our own stylesheets -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <a href="#content" class="sr-only">Skip to main content</a>
+
+  <!-- ===== SHARED HEADER (copy exactly the same on every page) ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="" width="44" height="44">
+        <span>Discover Segovia</span>
+      </a>
+      <nav class="main-menu" aria-label="Main menu">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-menu-list">
+          <span aria-hidden="true">☰</span> Menu
+        </button>
+        <ul id="main-menu-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="history.html">History</a></li>
+          <li><a href="sightseeing.html">Sightseeing</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="services.html">Eat &amp; sleep</a></li>
+          <li><a href="living-in-segovia.html">Living in Segovia</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="content" class="home">
+    <!-- Hero: decorative background video with a dark overlay; the poster is shown
+         while it loads and instead of the video with reduced motion (components.css) -->
+    <section class="hero" aria-labelledby="hero-title">
+      <video class="hero-video" autoplay muted loop playsinline
+             poster="img/video/video_poster.jpg" aria-hidden="true">
+        <source src="img/video/video_background.mp4" type="video/mp4">
+      </video>
+      <div class="hero-text">
+        <h1 id="hero-title">Segovia</h1>
+        <p>Two thousand years of history beneath the arches of the Aqueduct</p>
+        <a href="sightseeing.html" class="button">Start exploring</a>
+      </div>
+    </section>
+
+    <!-- Quick links to the sections -->
+    <section class="block" aria-labelledby="highlights-title">
+      <div class="container">
+        <h2 id="highlights-title">Must-sees</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="img/home/acueducto.webp" alt="Arches of the Roman Aqueduct behind a roundabout planted with red and yellow flowers">
+            <div class="card-body">
+              <h3>The Aqueduct</h3>
+              <p>A Roman structure built from granite blocks without mortar. The symbol of the city.</p>
+              <a href="sightseeing.html#aqueduct" class="button button-small">Read more</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/monuments/alcazar.jpg" alt="The Alcázar of Segovia on its rock, with its slate towers">
+            <div class="card-body">
+              <h3>The Alcázar</h3>
+              <p>Fortress and royal palace overlooking the confluence of the Eresma and Clamores rivers.</p>
+              <a href="sightseeing.html#alcazar" class="button button-small">Read more</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/monuments/cathedral.jpg" alt="Tower and domes of Segovia Cathedral">
+            <div class="card-body">
+              <h3>The Cathedral</h3>
+              <p>Known as the "Lady of Cathedrals", one of the last Gothic cathedrals built in Spain.</p>
+              <a href="sightseeing.html#cathedral" class="button button-small">Read more</a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="img/home/Cochinillo_Asado_Segoviano.jpg" alt="Several roast suckling pigs on a metal tray, one being cut with the edge of a plate">
+            <div class="card-body">
+              <h3>Food</h3>
+              <p>Roast suckling pig, La Granja giant beans and Segovian ponche for dessert.</p>
+              <a href="services.html#food" class="button button-small">Read more</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo gallery -->
+    <section class="block" aria-labelledby="gallery-title">
+      <div class="container">
+        <h2 id="gallery-title">Segovia in pictures</h2>
+        <div class="gallery">
+          <figure>
+            <img src="img/home/gallery-1.jpg" alt="Night view of the illuminated Aqueduct" loading="lazy">
+            <figcaption>The Aqueduct at night</figcaption>
+          </figure>
+          <figure>
+            <img src="img/home/gallery-2.jpg" alt="Segovia's Plaza Mayor with the Cathedral in the background" loading="lazy">
+            <figcaption>Plaza Mayor</figcaption>
+          </figure>
+          <figure>
+            <img src="img/home/gallery-3.jpg" alt="Cobbled street in the old Jewish quarter" loading="lazy">
+            <figcaption>The Jewish quarter</figcaption>
+          </figure>
+          <figure>
+            <img src="img/home/gallery-4.jpg" alt="Snow-covered Sierra de Guadarrama seen from the city" loading="lazy">
+            <figcaption>The Sierra de Guadarrama</figcaption>
+          </figure>
+          <figure>
+            <img src="img/home/gallery-5.jpg" alt="Façade of the Casa de los Picos with its diamond-point decoration" loading="lazy">
+            <figcaption>Casa de los Picos</figcaption>
+          </figure>
+          <figure>
+            <img src="img/home/gallery-6.jpg" alt="Gardens and fountains of the Royal Palace of La Granja" loading="lazy">
+            <figcaption>La Granja de San Ildefonso</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming events (summary of the events page) -->
+    <section class="block" aria-labelledby="upcoming-title">
+      <div class="container">
+        <h2 id="upcoming-title">Coming soon</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card-body">
+              <h3>Feast of Saint Agatha</h3>
+              <p><time datetime="2027-02-07">7 February 2027</time> · Zamarramala</p>
+              <p>The women mayors take charge of the village for a day.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <h3>Titirimundi</h3>
+              <p><time datetime="2027-05">May 2027</time> · Streets and squares</p>
+              <p>International puppet festival throughout the old town.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body">
+              <h3>Saint John and Saint Peter Festivities</h3>
+              <p><time datetime="2027-06-24">Late June 2027</time> · All over the city</p>
+              <p>The patron saint festivities, with concerts and activities for all ages.</p>
+            </div>
+          </article>
+        </div>
+        <p class="centered"><a href="events.html" class="button">See all events</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== SHARED FOOTER (copy exactly the same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <section>
+        <h2>Discover Segovia</h2>
+        <p>An imaginary presentation of the city made as an academic project.</p>
+      </section>
+      <section>
+        <h2>Navigation</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="history.html">History</a></li>
+          <li><a href="sightseeing.html">Sightseeing</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="services.html">Eat &amp; sleep</a></li>
+          <li><a href="living-in-segovia.html">Living in Segovia</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Tourist Office</h2>
+        <address>
+          Plaza del Azoguejo, 1<br>
+          40001 Segovia<br>
+          <a href="tel:+34921000000">921 000 000</a>
+        </address>
+      </section>
+      <p class="credits">&copy; 2026 Team [names] · ITW Project · Image credits in the README</p>
+    </div>
+  </footer>
+</body>
+</html>

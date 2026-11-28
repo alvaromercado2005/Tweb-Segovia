@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact details for the Segovia Tourist Office, monument opening hours and enquiry form.">
+  <title>Contact | Discover Segovia</title>
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+  <script src="js/menu.js" defer></script>
+</head>
+<body>
+  <a href="#content" class="sr-only">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="" width="44" height="44">
+        <span>Discover Segovia</span>
+      </a>
+      <nav class="main-menu" aria-label="Main menu">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-menu-list">
+          <span aria-hidden="true">☰</span> Menu
+        </button>
+        <ul id="main-menu-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="history.html">History</a></li>
+          <li><a href="sightseeing.html">Sightseeing</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="services.html">Eat &amp; sleep</a></li>
+          <li><a href="living-in-segovia.html">Living in Segovia</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumbs">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li>Contact</li>
+      </ol>
+    </nav>
+
+    <!-- Two-column variant: local menu | content -->
+    <div class="page two-columns">
+      <nav class="local-menu" aria-label="On this page">
+        <h2>On this page</h2>
+        <ul>
+          <li><a href="#office">Tourist Office</a></li>
+          <li><a href="#opening-hours">Opening hours</a></li>
+          <li><a href="#map">Getting here</a></li>
+          <li><a href="#contact-form">Write to us</a></li>
+        </ul>
+      </nav>
+
+      <main id="content">
+        <h1>Contact</h1>
+
+        <section id="office">
+          <h2>Tourist Office</h2>
+          <address>
+            <strong>Visitor Reception Centre</strong><br>
+            Plaza del Azoguejo, 1<br>
+            40001 Segovia<br>
+            Phone: <a href="tel:+34921000000">921 000 000</a><br>
+            Email: <a href="mailto:info@discoversegovia.example">info@discoversegovia.example</a>
+          </address>
+        </section>
+
+        <section id="opening-hours">
+          <h2>Opening hours</h2>
+          <div class="table-scroll">
+            <table>
+              <caption>Opening hours (sample data)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Place</th>
+                  <th scope="col">Winter</th>
+                  <th scope="col">Summer</th>
+                  <th scope="col">Admission</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Tourist Office</th><td>10:00–18:00</td><td>10:00–20:00</td><td>—</td></tr>
+                <tr><th scope="row">Alcázar</th><td>10:00–18:00</td><td>10:00–20:00</td><td>Ask</td></tr>
+                <tr><th scope="row">Cathedral</th><td>9:30–18:30</td><td>9:00–21:30</td><td>Ask</td></tr>
+                <tr><th scope="row">Antonio Machado House-Museum</th><td>11:00–14:00</td><td>11:00–19:00</td><td>Ask</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="map" class="map">
+          <h2>Getting here</h2>
+          <iframe
+            title="Map of central Segovia with the Aqueduct"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-4.1300%2C40.9420%2C-4.1060%2C40.9540&amp;layer=mapnik&amp;marker=40.9480%2C-4.1180"
+            loading="lazy"></iframe>
+          <p><a href="https://www.openstreetmap.org/?mlat=40.9480&amp;mlon=-4.1180#map=16/40.9480/-4.1180">View larger map</a></p>
+        </section>
+
+        <section id="contact-form">
+          <h2>Write to us</h2>
+          <!-- The form is not sent to any server (static project) -->
+          <form action="#" method="post">
+            <fieldset>
+              <legend>Your details</legend>
+              <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" required>
+              </div>
+              <div class="field">
+                <label for="phone">Phone (optional)</label>
+                <input type="tel" id="phone" name="phone" placeholder="600 000 000">
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Your enquiry</legend>
+              <fieldset class="field field-options radio-group">
+                <legend>I am a…</legend>
+                <div>
+                  <input type="radio" id="tourist" name="profile" value="tourist" checked>
+                  <label for="tourist">Tourist</label>
+                  <input type="radio" id="resident" name="profile" value="resident">
+                  <label for="resident">Resident</label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic">
+                  <option value="tours">Guided tours</option>
+                  <option value="events">Events</option>
+                  <option value="accommodation">Accommodation</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="date">Planned visit date</label>
+                <input type="date" id="date" name="date">
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write your enquiry here" required></textarea>
+              </div>
+              <div class="field field-options">
+                <div>
+                  <input type="checkbox" id="newsletter" name="newsletter">
+                  <label for="newsletter">I'd like to receive the monthly events calendar</label>
+                </div>
+              </div>
+            </fieldset>
+
+            <button type="submit">Send enquiry</button>
+          </form>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <section>
+        <h2>Discover Segovia</h2>
+        <p>An imaginary presentation of the city made as an academic project.</p>
+      </section>
+      <section>
+        <h2>Navigation</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="history.html">History</a></li>
+          <li><a href="sightseeing.html">Sightseeing</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="services.html">Eat &amp; sleep</a></li>
+          <li><a href="living-in-segovia.html">Living in Segovia</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Tourist Office</h2>
+        <address>
+          Plaza del Azoguejo, 1<br>
+          40001 Segovia<br>
+          <a href="tel:+34921000000">921 000 000</a>
+        </address>
+      </section>
+      <p class="credits">&copy; 2026 Team [names] · ITW Project · Image credits in the README</p>
+    </div>
+  </footer>
+</body>
+</html>
