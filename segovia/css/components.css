@@ -78,13 +78,11 @@ main.home {
 @media (prefers-reduced-motion: reduce) {
   .hero-text { animation: none; }
 
-  /* No video: show the poster as a still background (aqueduct photo if missing).
-     The darkening comes from .hero::before */
+  /* Show the Aqueduct photo as a still background.
+     The darkening comes from .hero::before. */
   .hero-video { display: none; }
   .hero {
-    background-image:
-      url("../img/video/video_poster.jpg"),
-      url("../img/home/aqueduct.jpg");
+    background-image: url("../img/home/aqueduct.jpg");
   }
 }
 
@@ -331,10 +329,8 @@ tbody tr:hover {
   background-color: var(--color-stone-light);
 }
 
-/* ---------- Ratings with <meter> ---------- */
-meter {
-  width: 8rem;
-  vertical-align: middle;
+#office address + address {
+  margin-top: 1.25rem;
 }
 
 /* ---------- Form (Unit 2 and form pseudo-classes) ---------- */
@@ -433,6 +429,7 @@ main a[href^="http"]::after {
 meter {
   width: 160px;
   height: 0.8rem;
+  vertical-align: middle;
 }
 
 /* Chrome / Edge / Safari */
