@@ -4,11 +4,11 @@ An unofficial presentation of Segovia made as an academic project. It is not an 
 
 ## Team
 
-| Member |
-|---|
-| Álvaro Mercado |
-| Rubén Granados |
-| Carlos Castro |
+| Member | Contribution |
+|---|---|
+| Álvaro Mercado | |
+| Rubén Granados | |
+| Carlos Castro | |
 
 ## Structure
 
@@ -29,7 +29,7 @@ segovia/
 ├── js/
 │   └── menu.js             Responsive hamburger-menu behaviour
 └── img/
-    ├── logo.png            Team logo
+    ├── logo.png            Project logo
     ├── home/
     ├── history/
     ├── monuments/
@@ -62,10 +62,10 @@ segovia/
 - Decorative background video with a poster image on the home page
 - Responsive images with `<picture>` on the sightseeing page
 - Ratings displayed with semantic `<meter>` elements on the services page
-- *Mobile first* media queries with breakpoints at 768 px and 1200 px (unit 7)
+- Media queries at 600 px, 768 px, 820/821 px and 1200 px: mostly *mobile first* (`min-width`), with `max-width` queries at 600 px and 820 px (unit 7)
 - `column-count` for text in columns (unit 3)
 - `filter`, `transform`, `transition` and `@keyframes` (unit 8)
-- `@media print` and `@page` (unit 8)
+- Print styles loaded with `<link media="print">`, plus `@page` (unit 8)
 - "Skip to content" link with `.sr-only` (unit 11)
 
 ## Validation
@@ -75,7 +75,7 @@ segovia/
 
 ## Image credits
 
-The photos were resized and compressed with Squoosh. Credits name the original authors; cropping, resizing and format conversion were made for this academic site. The credited creators do not endorse it. All linked photos and the video were obtained from Wikimedia Commons.
+Most photos were resized and compressed with Squoosh. Credits name the original authors; cropping, resizing and format conversion were made for this academic site. The credited creators do not endorse it. Most photos come from Wikimedia Commons. The exceptions are `img/services/restaurant-4.jpg` (own photo), the background video (Pexels) and the logo (generated with ChatGPT).
 
 | Local file | Author | Source | Licence |
 |---|---|---|---|
@@ -103,15 +103,25 @@ The photos were resized and compressed with Squoosh. Credits name the original a
 | `img/services/ponche.webp` | MiguelAlanCS | [Ponchesegovia](https://commons.wikimedia.org/wiki/File:Ponchesegovia.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | `img/services/restaurant-2.jpg` | Zarateman | [Casa Duque](https://commons.wikimedia.org/wiki/File:Segovia_-_Casa_Duque.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | `img/services/restaurant-3.jpg` | Zarateman | [Mesón de Cándido](https://commons.wikimedia.org/wiki/File:Segovia_-_Meson_de_Candido_1.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| `img/video/video_background.mp4` | Emilio J. Rodríguez Posada | [Aqueduct of Segovia in 2016](https://commons.wikimedia.org/wiki/File:Acueducto_de_Segovia_en_2016.webm) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
-| `img/logo.png` | Project team | Original artwork for this project | Team artwork; no external licence |
+| `img/services/restaurant-4.jpg` | Álvaro Mercado | Photo by Álvaro Mercado (own work) | Own work; no external licence |
+| `img/video/video_background.mp4` | Steven HAuse | [Aerial view of the Alcázar of Segovia](https://www.pexels.com/es-es/video/ciudad-paisaje-punto-de-referencia-edificio-27650786/) (Pexels) | [Pexels License](https://www.pexels.com/license/) |
+| `img/logo.png` | Generated with ChatGPT | AI-generated image for this project | No external licence |
 
 The video poster reuses `img/home/aqueduct.jpg` and has the same credit. All Creative Commons source pages and licences are linked above.
 
 ## Factual sources
 
-The contact details, opening hours and admission prices are checked against the [Segovia Visitor Reception Centre](https://www.turismodesegovia.com/en/tourist-services/visitors-reception-centre), [Segovia City Council](https://segovia.es/index.php/contacto), [Alcázar](https://www.alcazardesegovia.com/) and [Alcázar tickets](https://entradas.alcazardesegovia.com/es/1675-web-abonos), and the [Cathedral](https://catedralsegovia.es/horarios-y-tarifas/) official sites. Hours and prices can change; check the linked institutions before visiting. The [San Frutos festival](https://www.turismodesegovia.com/es/agenda/eventos/san-frutos-2026) is a real annual October celebration. The news items refer to the City Council's reports on [Aqueduct lighting](https://www.segovia.es/area/obras-servicios-e-infraestructuras-municipales/actualidad/noticias/el-ayuntamiento-inicia-1) and [Heritage Nights](https://segovia.es/actualidad/noticias/segovia-celebra-las-noches-del-patrimonio-con-una-programacion-que-une-historia).
+Contact details, opening hours and admission prices on the Contact page refer to the official sites of the [Segovia Visitor Reception Centre](https://www.turismodesegovia.com/en/tourist-services/visitors-reception-centre), [Segovia City Council](https://segovia.es/index.php/contacto), the [Alcázar](https://www.alcazardesegovia.com/) ([tickets](https://entradas.alcazardesegovia.com/es/1675-web-abonos)) and the [Cathedral](https://catedralsegovia.es/horarios-y-tarifas/). Hours and prices can change; check the linked institutions before visiting. The facility opening hours and waste-collection information on the Living in Segovia page are sample data for this academic project.
 
-## Uso de herramientas de IA
+- Aqueduct date, 167 arches, about 20,400 blocks and about 15 km: Junta de Castilla y León, leaflet "El acueducto de Segovia": https://jcyl.es/jcyl/patrimoniocultural/GuiaLugaresArqueologicos/wp-content/uploads/2022/11/Folleto-acueducto-2.pdf
+- Acebeda river and blocks without mortar: Spain.info: https://www.spain.info/es/lugares-interes/acueducto-segovia
+- Arches destroyed in 1072 and rebuilt in the 15th century: Wikipedia, "Aqueduct of Segovia": https://en.wikipedia.org/wiki/Aqueduct_of_Segovia
+- Aqueduct in use until 1973: El Debate: https://www.eldebate.com/historia/20241008/espana-turquia-siete-acueductos-romanos-han-llegado-nuestros-dias_233806_amp.html
+- Antonio Machado, "Proverbios y cantares" XXIV, *Nuevas canciones*: Wikisource: https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)
+- Publication year of *Nuevas canciones* (1924): escritores.org: https://www.escritores.org/recursos-para-escritores/recursos-1/colaboraciones/39780-centenarias-canciones-de-machado
+- San Frutos festival (annual, October): https://www.turismodesegovia.com/es/agenda/eventos/san-frutos-2026
+- News items: City Council reports on [Aqueduct lighting](https://www.segovia.es/area/obras-servicios-e-infraestructuras-municipales/actualidad/noticias/el-ayuntamiento-inicia-1) and [Heritage Nights](https://segovia.es/actualidad/noticias/segovia-celebra-las-noches-del-patrimonio-con-una-programacion-que-une-historia).
 
-OpenAI Codex assisted with source research, drafting and code edits for this academic project. Addresses, opening hours, admission prices, event details and image licences were checked against the sources linked above. The team remains responsible for reviewing and publishing the final content.
+## Use of AI tools
+
+_[To be written by the team]_
