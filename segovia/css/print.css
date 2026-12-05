@@ -72,14 +72,51 @@ h1, h2, h3 {
   break-after: avoid;
 }
 
-section,
+/* Long sections and tables must flow onto the next sheet. Keeping a whole
+   section on one sheet can leave most of the previous sheet empty. */
 figure,
-table {
+tr {
   break-inside: avoid;
+}
+
+.cards {
+  display: block;
+}
+
+.card {
+  display: block;
+  box-shadow: none;
+  margin-bottom: 1rem;
+}
+
+.text-columns {
+  column-count: 1;
+}
+
+.floating {
+  float: none;
+  width: auto;
+  margin: 1rem 0;
+}
+
+.table-scroll {
+  overflow: visible;
+}
+
+thead {
+  display: table-header-group;
 }
 
 img {
   max-width: 60%;
+  max-height: 7cm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.card img {
+  max-width: 45%;
 }
 
 /* Show the address of external links */
