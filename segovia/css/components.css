@@ -23,7 +23,6 @@ main.home {
   text-align: center;
   color: var(--color-white);
   overflow: hidden;            /* crop the video to the hero */
-  isolation: isolate;          /* own stacking context: never above the sticky header */
   background-image: url("../img/home/aqueduct.jpg");
   background-size: cover;
   background-position: center;
