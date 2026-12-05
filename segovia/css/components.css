@@ -15,18 +15,18 @@ main.home {
 /* Layers, from back to front: background image (only visible if the video
    cannot play) → video → dark overlay (::before) → text */
 .hero {
-  position: relative;          /* container for the absolutely positioned layers */
+  position: relative;
   min-height: 70vh;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
   color: var(--color-white);
-  overflow: hidden;            /* crop the video to the hero */
+  overflow: hidden;
   background-image: url("../img/home/aqueduct.jpg");
   background-size: cover;
   background-position: center;
-  background-color: var(--color-tile-dark); /* in case the image is missing */
+  background-color: var(--color-tile-dark);
 }
 
 .hero-video {
@@ -46,7 +46,10 @@ main.home {
 .hero::before {
   content: "";
   position: absolute;
-  inset: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
   background-color: rgba(0, 0, 0, 0.45);
   z-index: 1;
 }
@@ -67,7 +70,7 @@ main.home {
 
 .hero p {
   font-size: 1.25rem;
-  margin-bottom: 1.5rem;
+  margin-bottom: var(--gap-lg);
 }
 
 /* Entrance animation (Unit 8: @keyframes) */
@@ -83,9 +86,6 @@ main.home {
   /* Show the Aqueduct photo as a still background.
      The darkening comes from .hero::before. */
   .hero-video { display: none; }
-  .hero {
-    background-image: url("../img/home/aqueduct.jpg");
-  }
 }
 
 /* ---------- Buttons ---------- */
@@ -135,7 +135,7 @@ button:focus {
 
 .centered {
   text-align: center;
-  margin-top: 1.5rem;
+  margin-top: var(--gap-lg);
 }
 
 .block > .container > h2 {
@@ -148,7 +148,7 @@ button:focus {
   display: grid;
   /* min(): never wider than the container on very narrow screens */
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1.5rem;
+  gap: var(--gap-lg);
 }
 
 .card {
@@ -178,7 +178,7 @@ button:focus {
 /* ---------- Gallery with effects (Unit 8) ---------- */
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(var(--card-min-width), 1fr));
   gap: 0.75rem;
 }
 
@@ -203,12 +203,12 @@ button:focus {
 
 /* ---------- Figures inside the text ---------- */
 figure {
-  margin: 1.5rem 0;
+  margin: var(--gap-lg) 0;
 }
 
 figcaption {
   font-size: 0.9rem;
-  color: #6b5d55;
+  color: var(--color-muted);
   margin-top: 0.4rem;
   font-style: italic;
 }
@@ -217,7 +217,7 @@ figcaption {
 .floating {
   float: right;
   width: 40%;
-  margin: 0 0 1rem 1.5rem;
+  margin: 0 0 1rem var(--gap-lg);
 }
 
 .clear {
@@ -278,7 +278,7 @@ details[open] summary {
   margin-bottom: 0.5rem;
 }
 
-/* ---------- Definition list (notable people, dishes) ---------- */
+/* ---------- Definition list (notable people) ---------- */
 dl.definitions dt {
   font-weight: bold;
   color: var(--color-tile-dark);
@@ -286,7 +286,7 @@ dl.definitions dt {
 }
 
 dl.definitions dd {
-  margin-left: 1.5rem;
+  margin-left: var(--gap-lg);
 }
 
 /* ---------- Data tables (Units 2 and 5) ---------- */
@@ -301,7 +301,6 @@ table {
 }
 
 caption {
-  caption-side: top;
   text-align: left;
   font-weight: bold;
   padding-bottom: 0.5rem;
@@ -339,8 +338,8 @@ tbody tr:hover {
 form fieldset {
   border: 1px solid var(--color-stone);
   border-radius: var(--radius);
-  padding: 1rem 1.5rem;
-  margin-bottom: 1.5rem;
+  padding: 1rem var(--gap-lg);
+  margin-bottom: var(--gap-lg);
 }
 
 form legend {
@@ -387,7 +386,7 @@ input[type="date"],
 select,
 textarea {
   padding: 0.6rem;
-  border: 1px solid #8f7f6b;   /* 3.9:1 against white (WCAG AA for UI: 3:1) */
+  border: 1px solid var(--color-border-input);   /* 3.9:1 against white (WCAG AA for UI: 3:1) */
   border-radius: var(--radius);
   font-family: inherit;
   font-size: 1rem;
@@ -410,7 +409,7 @@ input:not(:placeholder-shown):invalid {
 }
 
 ::placeholder {
-  color: #9b8f84;
+  color: #73685e;
   font-style: italic;
 }
 
@@ -443,6 +442,6 @@ meter {
 .page-banner img {
   width: 100%;
   height: 260px;
-  object-fit: cover;          /* crops without distorting */
+  object-fit: cover;
   border-radius: var(--radius);
 }
