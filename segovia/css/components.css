@@ -147,7 +147,7 @@ button:focus {
 .cards {
   display: grid;
   /* min(): never wider than the container on very narrow screens */
-  grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 1.5rem;
 }
 
@@ -254,7 +254,7 @@ figcaption {
 }
 
 /* ---------- Section highlighted when reached via anchor (:target) ---------- */
-main :is(section, article):target {
+main section:target, main article:target {
   outline: 3px solid var(--color-stone);
   outline-offset: 0.5rem;
   border-radius: var(--radius);
@@ -369,7 +369,8 @@ form legend {
 .radio-group {
   border: 0;
   padding: 0;
-  margin-inline: 0;
+  margin-left: 0;
+  margin-right: 0;
   min-width: 0;
 }
 
