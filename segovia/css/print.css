@@ -37,6 +37,36 @@ main {
   padding: 0;
 }
 
+/* .hero h1 is more specific than the generic h1 rule below. */
+.hero {
+  min-height: 0;
+  background: none;
+  color: #000;
+}
+
+.hero-video,
+.hero::before {
+  display: none;
+}
+
+.hero-text {
+  padding: 0;
+  animation: none;
+}
+
+.hero h1 {
+  color: #000;
+  text-shadow: none;
+}
+
+.hero .button,
+.hero .button:link,
+.hero .button:visited {
+  color: #000;
+  background: none;
+  border: 1px solid #000;
+}
+
 h1, h2, h3 {
   color: #000;
   break-after: avoid;
