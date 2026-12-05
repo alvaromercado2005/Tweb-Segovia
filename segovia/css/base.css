@@ -22,7 +22,7 @@
 
   /* Space reserved under the sticky header (anchors, sticky local menu).
      Slightly taller than the header at each breakpoint */
-  --header-offset: 4.5rem;
+  --header-offset: 5rem;
 
   /* Sizes */
   --max-width: 75rem;          /* 1200px */
@@ -34,8 +34,8 @@
   --gap-lg: 1.5rem;
 }
 
-@media only screen and (min-width: 821px) {
-  :root { --header-offset: 8rem; }
+@media only screen and (min-width: 768px) {
+  :root { --header-offset: 9rem; }
 }
 
 /* Desktop: logo and menu on a single row */
