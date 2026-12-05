@@ -431,23 +431,6 @@ meter {
   vertical-align: middle;
 }
 
-/* Chrome / Edge / Safari */
-meter::-webkit-meter-bar {
-  background: var(--color-stone-light);
-  border: none;
-  border-radius: 999px;
-}
-
-meter::-webkit-meter-optimum-value {
-  background: var(--color-tile);
-  border-radius: 999px;
-}
-
-/* Firefox */
-meter::-moz-meter-bar {
-  background: var(--color-tile);
-  border-radius: 999px;
-}
 /* Wide image under the page title */
 .page-banner {
   margin: 1rem 0 2rem;
