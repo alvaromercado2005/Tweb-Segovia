@@ -1,19 +1,17 @@
-/* =========================================================
-   layout.css – fixed header, global navigation, page grid
-   (multi-column) and footer.
-   "Mobile first" approach: one column first, then widened
-   with media queries (Unit 7).
-   ========================================================= */
+/* layout.css – header, menu, page grid and footer; mobile first, widened with media queries */
 
-/* ---------- Centred container (Unit 6: page setup) ---------- */
+
+/* ---------- Container ---------- */
 .container {
   width: 100%;
   max-width: var(--max-width);
-  margin: 0 auto;              /* centred with automatic margins */
+  margin: 0 auto;              /* centres the container on the page */
   padding: 0 var(--spacing);
 }
 
-/* ---------- Fixed header (Unit 5: position sticky) ---------- */
+
+/* ---------- Header (stays on top) ---------- */
+/* sticky, not fixed: it stays in the page flow, so content starts below it with no extra margin */
 .site-header {
   position: sticky;
   top: 0;
@@ -24,7 +22,7 @@
 }
 
 .site-header .container {
-  display: flex;               /* logo and menu on the same row */
+  display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
@@ -51,7 +49,8 @@
   height: 44px;
 }
 
-/* ---------- Global navigation (Unit 6: horizontal list) ---------- */
+
+/* ---------- Main menu ---------- */
 .main-menu ul {
   display: flex;
   flex-wrap: wrap;
@@ -76,19 +75,19 @@
   color: var(--color-white);
 }
 
-/* Current page: attribute selector (Unit 3) */
+/* Highlight the link of the page you are on */
 .main-menu a[aria-current="page"] {
   background-color: var(--color-stone);
   color: var(--color-dark);
   font-weight: bold;
 }
 
-/* Hamburger button: hidden on desktop */
+/* The ☰ button is hidden on big screens */
 .menu-toggle {
   display: none;
 }
 
-/* Mobile: compact header and a menu that also works without JavaScript */
+/* Mobile: compact header; the menu only folds once menu.js has added has-js */
 @media only screen and (max-width: 767px) {
   .site-header .container {
     display: grid;
@@ -104,6 +103,7 @@
     font-size: 1rem;
   }
 
+  /* If the name is too long it ends with "…" */
   .logo span {
     overflow: hidden;
     text-overflow: ellipsis;
@@ -116,21 +116,23 @@
     flex: none;
   }
 
-  /* With no script, keep the full menu visible and the header non-sticky. */
+  /* Without JS: full menu always visible and header not sticky, so it never covers the page */
   html:not(.has-js) .site-header { position: static; }
   html:not(.has-js) .main-menu { grid-column: 1 / -1; }
 
-  /* JavaScript enables the button and the collapsible state together. */
+  /* With JS: show the ☰ button */
   html.has-js .menu-toggle {
     display: block;
     padding: 0.4rem 0.65rem;
     font-size: 0.9rem;
   }
 
+  /* With JS: list hidden until menu.js adds .is-open */
   html.has-js .main-menu ul {
     display: none;
   }
 
+  /* Open menu: a list that drops down under the header */
   html.has-js .main-menu.is-open ul {
     position: absolute;
     top: 100%;
@@ -152,7 +154,8 @@
   }
 }
 
-/* ---------- Breadcrumbs (Unit 11: context) ---------- */
+
+/* ---------- Breadcrumbs ---------- */
 .breadcrumbs ol {
   display: flex;
   flex-wrap: wrap;
@@ -162,14 +165,15 @@
   font-size: 0.9rem;
 }
 
-.breadcrumbs li + li::before { /* separator generated with CSS */
+.breadcrumbs li + li::before { /* adds a "›" between the links */
   content: "›";
   margin: 0 0.5em;
   color: var(--color-stone);
 }
 
-/* ---------- Page grid: multi-column (Unit 7) ---------- */
-/* Mobile: a single column */
+
+/* ---------- Page columns ---------- */
+/* Mobile: one column; grid-template-areas stacks local menu, content and sidebar */
 .page {
   display: grid;
   grid-template-columns: 1fr;
@@ -185,14 +189,15 @@
 .page > main        { grid-area: content; }
 .page > .sidebar    { grid-area: sidebar; }
 
-/* Page without a right sidebar (e.g. contact) */
+/* Pages without a sidebar (contact) */
 .page.two-columns {
   grid-template-areas:
     "local"
     "content";
 }
 
-/* ---------- Local menu (in-page navigation) ---------- */
+
+/* ---------- Local menu ---------- */
 .local-menu {
   background-color: var(--color-white);
   border-radius: var(--radius);
@@ -200,7 +205,7 @@
   box-shadow: var(--shadow);
 }
 
-/* Tablet: one navigation row beneath the logo and a two-column page */
+/* From 768px: menu on its own row; local menu and sidebar on the left, content on the right */
 @media only screen and (min-width: 768px) {
   .main-menu {
     flex: 1 1 100%;
@@ -233,16 +238,17 @@
 
   .local-menu {
     position: sticky;
-    top: var(--header-offset); /* stays visible below the header */
+    top: var(--header-offset); /* stays visible below the header when scrolling */
   }
 }
 
-/* Desktop: navigation and logo on one row; three page columns */
+/* From 1200px: logo and menu on one row; three columns side by side */
 @media only screen and (min-width: 1200px) {
   .main-menu {
     flex: 0 1 auto;
     overflow-x: visible;
   }
+
   .main-menu ul { font-size: inherit; }
   .main-menu a { padding: 0.5rem 0.75rem; }
 
@@ -269,13 +275,15 @@
   text-decoration: none;
 }
 
+
 /* ---------- Main content and sidebar ---------- */
+/* White box that holds the content of each page */
 main {
   background-color: var(--color-white);
   border-radius: var(--radius);
   padding: 1.5rem;
   box-shadow: var(--shadow);
-  min-width: 0;                /* prevents overflow inside the grid */
+  min-width: 0;
 }
 
 .sidebar {
@@ -290,7 +298,7 @@ main {
   padding: 1rem;
 }
 
-/* Darker links on the stone background: 6.7:1 (terracotta was 4.4:1) */
+/* Darker links so they read well on the beige background */
 .sidebar a:link {
   color: var(--color-tile-dark);
 }
@@ -300,6 +308,7 @@ main {
   font-size: 1.1rem;
 }
 
+
 /* ---------- Footer ---------- */
 .site-footer {
   background-color: var(--color-dark);
@@ -308,6 +317,7 @@ main {
   margin-top: 2rem;
 }
 
+/* Footer split into columns that fit the screen width */
 .site-footer .container {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -332,7 +342,7 @@ main {
 .site-footer address { font-style: normal; }
 
 .site-footer .credits {
-  grid-column: 1 / -1;         /* spans the whole row */
+  grid-column: 1 / -1;         /* takes the whole width of the footer */
   border-top: 1px solid var(--color-tile-dark);
   padding-top: 1rem;
   font-size: 0.85rem;

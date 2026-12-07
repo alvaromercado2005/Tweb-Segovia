@@ -1,30 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Page settings: text encoding, mobile-friendly width and description for search engines -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="What's on in Segovia: festivities, festivals and events all year round.">
   <title>Events | Discover Segovia</title>
+
+  <!-- Small icon shown in the browser tab -->
   <link rel="icon" href="img/logo.png" type="image/png">
+
+  <!-- Load the fonts from Google Fonts (Cinzel for titles, Lora for text) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Lora:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+
+  <!-- Our CSS files; print.css is only used when the page is printed -->
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/print.css" media="print">
+
+  <!-- Mobile menu script; defer runs it after the HTML has been parsed -->
   <script src="js/menu.js" defer></script>
 </head>
 <body>
+  <!-- Hidden link that lets keyboard users jump straight to the content -->
   <a href="#content" class="sr-only">Skip to main content</a>
 
+  <!-- Shared site header: identical on every page except for aria-current -->
   <header class="site-header">
     <div class="container">
+      <!-- Logo and site name; clicking them goes to the home page -->
       <a href="index.html" class="logo">
         <img src="img/logo.png" alt="" width="44" height="44">
         <span>Discover Segovia</span>
       </a>
+
+      <!-- Main navigation; aria-current="page" marks the page being viewed -->
       <nav class="main-menu" aria-label="Main menu">
+        <!-- ☰ button that opens the menu; only shown on mobile -->
         <button class="menu-toggle" aria-expanded="false" aria-controls="main-menu-list">
           <span aria-hidden="true">☰</span> Menu
         </button>
@@ -42,6 +57,7 @@
   </header>
 
   <div class="container">
+    <!-- Breadcrumbs: shows where you are (Home › page) -->
     <nav class="breadcrumbs" aria-label="Breadcrumbs">
       <ol>
         <li><a href="index.html">Home</a></li>
@@ -49,7 +65,9 @@
       </ol>
     </nav>
 
+    <!-- Page grid: local nav, main and aside, placed with grid-template-areas (layout.css) -->
     <div class="page">
+      <!-- Local menu: links that jump to each section of this page -->
       <nav class="local-menu" aria-label="On this page">
         <h2>On this page</h2>
         <ul>
@@ -59,11 +77,14 @@
         </ul>
       </nav>
 
+      <!-- Main content of the page -->
       <main id="content">
         <h1>Events and what's on</h1>
 
         <section id="featured">
           <h2>Featured event</h2>
+
+          <!-- Featured event with photo and description -->
           <article>
             <figure>
               <img src="img/events/titirimundi.jpg" alt="Colourful carousel at Titirimundi in a Segovia square">
@@ -79,7 +100,8 @@
 
         <section id="calendar">
           <h2>Yearly calendar</h2>
-          <!-- DATA table, not a layout table (Units 2 and 6) -->
+
+          <!-- Table with the events of the year -->
           <div class="table-scroll">
             <table>
               <caption>Main festivities and events in 2027 (approximate dates)</caption>
@@ -111,6 +133,7 @@
                   <td>Free / ticket</td>
                 </tr>
                 <tr>
+                  <!-- rowspan="2": the June cell covers two rows because June has two events -->
                   <th scope="row" rowspan="2"><time datetime="2027-06">June</time></th>
                   <td>Saint John and Saint Peter Festivities</td>
                   <td>All over the city</td>
@@ -139,6 +162,7 @@
         </section>
 
         <section id="news">
+          <!-- Latest news, each one in its own article -->
           <h2>News</h2>
           <article>
             <h3>City begins new lighting for the Aqueduct</h3>
@@ -153,6 +177,7 @@
         </section>
       </main>
 
+      <!-- Side box with extra information -->
       <aside class="sidebar" aria-label="Additional information">
         <section>
           <h2>Organising an event?</h2>
@@ -162,12 +187,16 @@
     </div>
   </div>
 
+  <!-- Shared site footer: identical on every page -->
   <footer class="site-footer">
     <div class="container">
+      <!-- Short description of the website -->
       <section>
         <h2>Discover Segovia</h2>
         <p>An unofficial presentation of Segovia made as an academic project.</p>
       </section>
+
+      <!-- Links to all pages, repeated at the bottom -->
       <section>
         <h2>Navigation</h2>
         <ul>
@@ -180,6 +209,8 @@
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </section>
+
+      <!-- Address and phone of the tourist office -->
       <section>
         <h2>Tourist Office</h2>
         <address>
@@ -188,6 +219,8 @@
           <a href="tel:+34921466720">921 466 720</a>
         </address>
       </section>
+
+      <!-- Copyright and authors -->
       <p class="credits">&copy; 2026 Team Álvaro Mercado, Rubén Granados &amp; Carlos Castro · ITW Project · Image credits in the README</p>
     </div>
   </footer>

@@ -1,30 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Page settings: text encoding, mobile-friendly width and description for search engines -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Monuments, nature and surroundings of Segovia: Aqueduct, Alcázar, Cathedral, La Granja and more.">
   <title>Sightseeing | Discover Segovia</title>
+
+  <!-- Small icon shown in the browser tab -->
   <link rel="icon" href="img/logo.png" type="image/png">
+
+  <!-- Load the fonts from Google Fonts (Cinzel for titles, Lora for text) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Lora:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+
+  <!-- Our CSS files; print.css is only used when the page is printed -->
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/print.css" media="print">
+
+  <!-- Mobile menu script; defer runs it after the HTML has been parsed -->
   <script src="js/menu.js" defer></script>
 </head>
 <body>
+  <!-- Hidden link that lets keyboard users jump straight to the content -->
   <a href="#content" class="sr-only">Skip to main content</a>
 
+  <!-- Shared site header: identical on every page except for aria-current -->
   <header class="site-header">
     <div class="container">
+      <!-- Logo and site name; clicking them goes to the home page -->
       <a href="index.html" class="logo">
         <img src="img/logo.png" alt="" width="44" height="44">
         <span>Discover Segovia</span>
       </a>
+
+      <!-- Main navigation; aria-current="page" marks the page being viewed -->
       <nav class="main-menu" aria-label="Main menu">
+        <!-- ☰ button that opens the menu; only shown on mobile -->
         <button class="menu-toggle" aria-expanded="false" aria-controls="main-menu-list">
           <span aria-hidden="true">☰</span> Menu
         </button>
@@ -42,6 +57,7 @@
   </header>
 
   <div class="container">
+    <!-- Breadcrumbs: shows where you are (Home › page) -->
     <nav class="breadcrumbs" aria-label="Breadcrumbs">
       <ol>
         <li><a href="index.html">Home</a></li>
@@ -49,7 +65,9 @@
       </ol>
     </nav>
 
+    <!-- Page grid: local nav, main and aside, placed with grid-template-areas (layout.css) -->
     <div class="page">
+      <!-- Local menu: links that jump to each section of this page -->
       <nav class="local-menu" aria-label="On this page">
         <h2>On this page</h2>
         <ul>
@@ -63,6 +81,7 @@
         </ul>
       </nav>
 
+      <!-- Main content of the page -->
       <main id="content">
         <h1>Sightseeing in Segovia</h1>
         <p>
@@ -73,11 +92,12 @@
         <section id="monuments">
           <h2>Monuments</h2>
 
+          <!-- Aqueduct section; its id lets other pages link straight here -->
           <article id="aqueduct">
             <h3>Roman Aqueduct</h3>
             <figure>
               <picture>
-                <!-- Lighter image for mobile devices (Unit 2: picture + source) -->
+                <!-- On mobile a smaller image is loaded so the page is faster -->
                 <source srcset="img/monuments/aqueduct-mobile.jpg" media="(max-width: 767px)">
                 <img src="img/monuments/aqueduct.jpg" alt="Stone arches of the Roman Aqueduct receding towards Segovia's old town">
               </picture>
@@ -87,6 +107,8 @@
               More than 160 granite arches joined without mortar, reaching about 28 metres in height
               at their highest point.
             </p>
+
+            <!-- Box that opens when you click on it -->
             <details>
               <summary>Practical information</summary>
               <p>Free to visit 24 hours a day. The best viewpoint is the climb up to the
@@ -137,17 +159,21 @@
           <p>
             The city lies at the foot of the Sierra de Guadarrama National Park. Following the
             riverside walk along the Eresma and Clamores you can circle the old town on foot.
-            Beyond its historic streets, Segovia is surrounded by rugged Castilian landscapes. 
-            Just south of the city, the <strong>Sierra de Guadarrama National Park</strong> 
-            offers pine forests, granite peaks, and well-marked hiking trails like the route to Peñalara. 
-            To the northeast, the <strong>Hoces del Río Duratón</strong> carves deep limestone canyons 
+            Beyond its historic streets, Segovia is surrounded by rugged Castilian landscapes.
+            Just south of the city, the <strong>Sierra de Guadarrama National Park</strong>
+            offers pine forests, granite peaks, and well-marked hiking trails like the route to Peñalara.
+            To the northeast, the <strong>Hoces del Río Duratón</strong> carves deep limestone canyons
             where you can kayak along the river and spot colonies of griffon vultures nesting on the cliffs.
           </p>
+
+          <!-- Photo of the Duratón gorges -->
           <img src="img/monuments/hoces.jpg" alt="Limestone cliffs and river bend at Hoces del Río Duratón near Segovia">
         </section>
 
         <section id="surroundings">
           <h2>Surroundings</h2>
+
+          <!-- Cards with places to visit near Segovia -->
           <div class="cards">
             <article class="card">
               <img src="img/monuments/la-granja.jpg" alt="Formal hedges and flower beds in the gardens of the Royal Palace of La Granja">
@@ -174,6 +200,7 @@
         </section>
       </main>
 
+      <!-- Side box with extra information -->
       <aside class="sidebar" aria-label="Additional information">
         <section>
           <h2>Tip</h2>
@@ -191,12 +218,16 @@
     </div>
   </div>
 
+  <!-- Shared site footer: identical on every page -->
   <footer class="site-footer">
     <div class="container">
+      <!-- Short description of the website -->
       <section>
         <h2>Discover Segovia</h2>
         <p>An unofficial presentation of Segovia made as an academic project.</p>
       </section>
+
+      <!-- Links to all pages, repeated at the bottom -->
       <section>
         <h2>Navigation</h2>
         <ul>
@@ -209,6 +240,8 @@
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </section>
+
+      <!-- Address and phone of the tourist office -->
       <section>
         <h2>Tourist Office</h2>
         <address>
@@ -217,6 +250,8 @@
           <a href="tel:+34921466720">921 466 720</a>
         </address>
       </section>
+
+      <!-- Copyright and authors -->
       <p class="credits">&copy; 2026 Team Álvaro Mercado, Rubén Granados &amp; Carlos Castro · ITW Project · Image credits in the README</p>
     </div>
   </footer>

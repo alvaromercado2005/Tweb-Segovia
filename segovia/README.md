@@ -2,13 +2,14 @@
 
 An unofficial presentation of Segovia made as an academic project. It is not an official tourism or municipal website.
 
-## Team
+
+## Team Contributions
 
 | Member | Contribution |
 |---|---|
-| Álvaro Mercado | |
-| Rubén Granados | |
-| Carlos Castro | |
+| **Álvaro Mercado (team leader)** | Development of the HTML structure for three pages (`index.html`, `history.html` and `sightseeing.html`); development of `base.css` (CSS variables, colour palette, typography and global styles); implementation and maintenance of shared styles; content corrections and team coordination. |
+| **Carlos Castro** | Development of the HTML structure for two pages (`contact.html` and `events.html`); development of `layout.css` (page layouts and responsive design); implementation of `menu.js` (interactive navigation and mobile menu); development of `print.css`. |
+| **Rubén Granados** | Development of the HTML structure for two pages (`living-in-segovia.html` and `services.html`); development of `components.css` (reusable components and their styles); CSS optimisation and code refactoring; HTML/CSS debugging and W3C validation. |
 
 ## Structure
 
@@ -51,27 +52,16 @@ segovia/
 | No tables for layout | Tables only contain data (calendar, opening hours, accommodation) |
 | Semantic HTML5 | `header`, `nav`, `main`, `article`, `section`, `aside`, `footer`, `figure`, `time`, `address`, `details`… |
 
-## CSS techniques from the syllabus
 
-- CSS variables, Google Fonts, `box-sizing: border-box` (units 3 and 7)
-- Descendant selectors, attribute selectors, pseudo-classes (`:hover`, `:focus`, `:target`, `:nth-child`, `:valid`) and pseudo-elements (`::before`, `::after`, `::first-letter`, `::placeholder`)
-- `float` + `clear` for images inside text (unit 5)
-- `position: sticky` on the header and the local menu (unit 5)
-- Flexbox in the menu; Grid for the page, cards and gallery (units 6 and 7)
-- Hamburger menu controlled by `js/menu.js` for narrow screens
-- Decorative background video with a poster image on the home page
-- Responsive images with `<picture>` on the sightseeing page
-- Ratings displayed with semantic `<meter>` elements on the services page
-- Media queries at 600 px, 768 px, 820/821 px and 1200 px: mostly *mobile first* (`min-width`), with `max-width` queries at 600 px and 820 px (unit 7)
-- `column-count` for text in columns (unit 3)
-- `filter`, `transform`, `transition` and `@keyframes` (unit 8)
-- Print styles loaded with `<link media="print">`, plus `@page` (unit 8)
-- "Skip to content" link with `.sr-only` (unit 11)
 
 ## Validation
 
-- HTML: https://validator.w3.org/
-- CSS: https://jigsaw.w3.org/css-validator/
+All seven HTML pages and the four CSS files were checked with the W3C validators on 5/12/2026:
+
+- HTML: https://validator.w3.org/ — 0 errors
+- CSS: https://jigsaw.w3.org/css-validator/ — 0 errors
+
+The site was also tested at 320, 768 and 1366 px, without JavaScript and in print preview.
 
 ## Image credits
 
@@ -121,7 +111,14 @@ Contact details, opening hours and admission prices on the Contact page refer to
 - Publication year of *Nuevas canciones* (1924): escritores.org: https://www.escritores.org/recursos-para-escritores/recursos-1/colaboraciones/39780-centenarias-canciones-de-machado
 - San Frutos festival (annual, October): https://www.turismodesegovia.com/es/agenda/eventos/san-frutos-2026
 - News items: City Council reports on [Aqueduct lighting](https://www.segovia.es/area/obras-servicios-e-infraestructuras-municipales/actualidad/noticias/el-ayuntamiento-inicia-1) and [Heritage Nights](https://segovia.es/actualidad/noticias/segovia-celebra-las-noches-del-patrimonio-con-una-programacion-que-une-historia).
+- Opening hours, prices and phone numbers of the Alcázar and the Cathedral: Segovia Tourism, monument opening hours (March 2026): https://www.turismodesegovia.com/sites/default/files/Media/Files/2026-03/Horarios%20de%20monumentos%20marzo%202026.pdf
 
 ## Use of AI tools
 
-_[To be written by the team]_
+We used AI tools during the project and want to be transparent about how:
+
+Design advice (Claude): choosing the colour palette (with contrast checks), the typography and the font sizes of the site.
+
+Images and logo: advice on where to find freely licensed images (Wikimedia Commons, Pexels) and how to credit them; the logo was generated with ChatGPT.
+
+Code assistance: advice on how to organise the project's folder structure, help with resolving occasional coding questions, correcting specific issues and writing or improving code comments. The code itself was written by the team.

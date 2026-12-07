@@ -1,33 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Page settings: text encoding, mobile-friendly width and description for search engines -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Discover Segovia: monuments, history, events and services in the city of the Aqueduct.">
   <title>Discover Segovia | Home</title>
+
+  <!-- Small icon shown in the browser tab -->
   <link rel="icon" href="img/logo.png" type="image/png">
-  <!-- Google Fonts (Unit 3: external fonts) -->
+
+  <!-- Load the fonts from Google Fonts (Cinzel for titles, Lora for text) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Lora:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
-  <!-- Our own stylesheets -->
+
+  <!-- Our CSS files; print.css is only used when the page is printed -->
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/print.css" media="print">
+
+  <!-- Mobile menu script; defer runs it after the HTML has been parsed -->
   <script src="js/menu.js" defer></script>
 </head>
 <body>
+  <!-- Hidden link that lets keyboard users jump straight to the content -->
   <a href="#content" class="sr-only">Skip to main content</a>
 
-  <!-- ===== SHARED HEADER (copy exactly the same on every page) ===== -->
+  <!-- Shared site header: identical on every page except for aria-current -->
   <header class="site-header">
     <div class="container">
+      <!-- Logo and site name; clicking them goes to the home page -->
       <a href="index.html" class="logo">
         <img src="img/logo.png" alt="" width="44" height="44">
         <span>Discover Segovia</span>
       </a>
+
+      <!-- Main navigation; aria-current="page" marks the page being viewed -->
       <nav class="main-menu" aria-label="Main menu">
+        <!-- ☰ button that opens the menu; only shown on mobile -->
         <button class="menu-toggle" aria-expanded="false" aria-controls="main-menu-list">
           <span aria-hidden="true">☰</span> Menu
         </button>
@@ -44,14 +56,17 @@
     </div>
   </header>
 
+  <!-- Main content of the page -->
   <main id="content" class="home">
-    <!-- Hero: decorative background video with a dark overlay; the poster is shown
-         while it loads and instead of the video with reduced motion (components.css) -->
+    <!-- Hero: big banner with a background video and the main title -->
     <section class="hero">
+      <!-- Video that plays on its own, muted and in a loop, as a background -->
       <video class="hero-video" autoplay muted loop playsinline
              poster="img/home/aqueduct.jpg" aria-hidden="true">
         <source src="img/video/video_background.mp4" type="video/mp4">
       </video>
+
+      <!-- Main title, slogan and button to start exploring -->
       <div class="hero-text">
         <h1 id="hero-title">Segovia</h1>
         <p>Two thousand years of history beneath the arches of the Aqueduct</p>
@@ -59,7 +74,7 @@
       </div>
     </section>
 
-    <!-- Quick links to the sections -->
+    <!-- Cards with the main places, each linking to its page -->
     <section class="block">
       <div class="container">
         <h2 id="highlights-title">Must-sees</h2>
@@ -100,7 +115,7 @@
       </div>
     </section>
 
-    <!-- Photo gallery -->
+    <!-- Photo gallery; images load only when you scroll near them -->
     <section class="block">
       <div class="container">
         <h2 id="gallery-title">Segovia in pictures</h2>
@@ -133,7 +148,7 @@
       </div>
     </section>
 
-    <!-- Upcoming events (summary of the events page) -->
+    <!-- Cards with the next events -->
     <section class="block">
       <div class="container">
         <h2 id="upcoming-title">Coming soon</h2>
@@ -160,18 +175,23 @@
             </div>
           </article>
         </div>
+
+        <!-- Button that goes to the full events page -->
         <p class="centered"><a href="events.html" class="button">See all events</a></p>
       </div>
     </section>
   </main>
 
-  <!-- ===== SHARED FOOTER (copy exactly the same on every page) ===== -->
+  <!-- Shared site footer: identical on every page -->
   <footer class="site-footer">
     <div class="container">
+      <!-- Short description of the website -->
       <section>
         <h2>Discover Segovia</h2>
         <p>An unofficial presentation of Segovia made as an academic project.</p>
       </section>
+
+      <!-- Links to all pages, repeated at the bottom -->
       <section>
         <h2>Navigation</h2>
         <ul>
@@ -184,6 +204,8 @@
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </section>
+
+      <!-- Address and phone of the tourist office -->
       <section>
         <h2>Tourist Office</h2>
         <address>
@@ -192,6 +214,8 @@
           <a href="tel:+34921466720">921 466 720</a>
         </address>
       </section>
+
+      <!-- Copyright and authors -->
       <p class="credits">&copy; 2026 Team Álvaro Mercado, Rubén Granados &amp; Carlos Castro · ITW Project · Image credits in the README</p>
     </div>
   </footer>

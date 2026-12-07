@@ -1,30 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Page settings: text encoding, mobile-friendly width and description for search engines -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Contact details for the Segovia Tourist Office, monument opening hours and enquiry form.">
   <title>Contact | Discover Segovia</title>
+
+  <!-- Small icon shown in the browser tab -->
   <link rel="icon" href="img/logo.png" type="image/png">
+
+  <!-- Load the fonts from Google Fonts (Cinzel for titles, Lora for text) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Lora:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+
+  <!-- Our CSS files; print.css is only used when the page is printed -->
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/print.css" media="print">
+
+  <!-- Mobile menu script; defer runs it after the HTML has been parsed -->
   <script src="js/menu.js" defer></script>
 </head>
 <body>
+  <!-- Hidden link that lets keyboard users jump straight to the content -->
   <a href="#content" class="sr-only">Skip to main content</a>
 
+  <!-- Shared site header: identical on every page except for aria-current -->
   <header class="site-header">
     <div class="container">
+      <!-- Logo and site name; clicking them goes to the home page -->
       <a href="index.html" class="logo">
         <img src="img/logo.png" alt="" width="44" height="44">
         <span>Discover Segovia</span>
       </a>
+
+      <!-- Main navigation; aria-current="page" marks the page being viewed -->
       <nav class="main-menu" aria-label="Main menu">
+        <!-- ☰ button that opens the menu; only shown on mobile -->
         <button class="menu-toggle" aria-expanded="false" aria-controls="main-menu-list">
           <span aria-hidden="true">☰</span> Menu
         </button>
@@ -42,6 +57,7 @@
   </header>
 
   <div class="container">
+    <!-- Breadcrumbs: shows where you are (Home › page) -->
     <nav class="breadcrumbs" aria-label="Breadcrumbs">
       <ol>
         <li><a href="index.html">Home</a></li>
@@ -49,8 +65,9 @@
       </ol>
     </nav>
 
-    <!-- Two-column variant: local menu | content -->
+    <!-- Page layout in two columns: local menu on the left, content on the right -->
     <div class="page two-columns">
+      <!-- Local menu: links that jump to each section of this page -->
       <nav class="local-menu" aria-label="On this page">
         <h2>On this page</h2>
         <ul>
@@ -61,11 +78,14 @@
         </ul>
       </nav>
 
+      <!-- Main content of the page -->
       <main id="content">
         <h1>Contact</h1>
 
         <section id="office">
           <h2>Institutions</h2>
+
+          <!-- Addresses and phone numbers; clicking a number calls it on mobile -->
           <address>
             <strong>Visitor Reception Centre</strong><br>
             Plaza del Azoguejo, 1<br>
@@ -95,6 +115,8 @@
 
         <section id="opening-hours">
           <h2>Opening hours and prices</h2>
+
+          <!-- Table wrapper: on small screens the table scrolls sideways -->
           <div class="table-scroll">
             <table>
               <caption>Published visiting hours and standard admission</caption>
@@ -114,11 +136,15 @@
               </tbody>
             </table>
           </div>
+
+          <!-- Links to the official websites to check the latest info -->
           <p>Hours and prices may change on holidays or for special services. Check the <a href="https://www.turismodesegovia.com/en/tourist-services/visitors-reception-centre">Visitor Reception Centre</a>, <a href="https://segovia.es/index.php/contacto">City Council</a>, <a href="https://entradas.alcazardesegovia.com/es/1675-web-abonos">Alcázar</a> and <a href="https://catedralsegovia.es/horarios-y-tarifas/">Cathedral</a> before visiting.</p>
         </section>
 
         <section id="map" class="map">
           <h2>Getting here</h2>
+
+          <!-- Map of Segovia embedded from OpenStreetMap -->
           <iframe
             title="Map of central Segovia with the Aqueduct"
             src="https://www.openstreetmap.org/export/embed.html?bbox=-4.1300%2C40.9420%2C-4.1060%2C40.9540&amp;layer=mapnik&amp;marker=40.9480%2C-4.1180"
@@ -129,8 +155,10 @@
         <section id="contact-form">
           <h2>Write to us</h2>
           <p><strong>Demo form: messages are not sent.</strong></p>
-          <!-- The form is not sent to any server (static project) -->
+
+          <!-- Contact form (demo only: it does not send anything) -->
           <form action="#" method="post">
+            <!-- Group of fields with the user's details -->
             <fieldset>
               <legend>Your details</legend>
               <div class="field">
@@ -149,6 +177,8 @@
 
             <fieldset>
               <legend>Your enquiry</legend>
+
+              <!-- Radio buttons: you can only pick one option -->
               <fieldset class="field field-options radio-group">
                 <legend>I am a…</legend>
                 <div>
@@ -169,6 +199,8 @@
               </div>
               <div class="field">
                 <label for="date">Planned visit date</label>
+
+                <!-- Field that opens a calendar to pick a date -->
                 <input type="date" id="date" name="date">
               </div>
               <div class="field">
@@ -183,6 +215,7 @@
               </div>
             </fieldset>
 
+            <!-- Button that submits the form -->
             <button type="submit">Send enquiry</button>
           </form>
         </section>
@@ -190,12 +223,16 @@
     </div>
   </div>
 
+  <!-- Shared site footer: identical on every page -->
   <footer class="site-footer">
     <div class="container">
+      <!-- Short description of the website -->
       <section>
         <h2>Discover Segovia</h2>
         <p>An unofficial presentation of Segovia made as an academic project.</p>
       </section>
+
+      <!-- Links to all pages, repeated at the bottom -->
       <section>
         <h2>Navigation</h2>
         <ul>
@@ -208,6 +245,8 @@
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </section>
+
+      <!-- Address and phone of the tourist office -->
       <section>
         <h2>Tourist Office</h2>
         <address>
@@ -216,6 +255,8 @@
           <a href="tel:+34921466720">921 466 720</a>
         </address>
       </section>
+
+      <!-- Copyright and authors -->
       <p class="credits">&copy; 2026 Team Álvaro Mercado, Rubén Granados &amp; Carlos Castro · ITW Project · Image credits in the README</p>
     </div>
   </footer>

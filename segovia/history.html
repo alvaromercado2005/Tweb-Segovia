@@ -1,30 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Page settings: text encoding, mobile-friendly width and description for search engines -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="History of Segovia from the Celtiberians to the present day, and the city's notable people.">
   <title>History | Discover Segovia</title>
+
+  <!-- Small icon shown in the browser tab -->
   <link rel="icon" href="img/logo.png" type="image/png">
+
+  <!-- Load the fonts from Google Fonts (Cinzel for titles, Lora for text) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Lora:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+
+  <!-- Our CSS files; print.css is only used when the page is printed -->
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/print.css" media="print">
+
+  <!-- Mobile menu script; defer runs it after the HTML has been parsed -->
   <script src="js/menu.js" defer></script>
 </head>
 <body>
+  <!-- Hidden link that lets keyboard users jump straight to the content -->
   <a href="#content" class="sr-only">Skip to main content</a>
 
+  <!-- Shared site header: identical on every page except for aria-current -->
   <header class="site-header">
     <div class="container">
+      <!-- Logo and site name; clicking them goes to the home page -->
       <a href="index.html" class="logo">
         <img src="img/logo.png" alt="" width="44" height="44">
         <span>Discover Segovia</span>
       </a>
+
+      <!-- Main navigation; aria-current="page" marks the page being viewed -->
       <nav class="main-menu" aria-label="Main menu">
+        <!-- ☰ button that opens the menu; only shown on mobile -->
         <button class="menu-toggle" aria-expanded="false" aria-controls="main-menu-list">
           <span aria-hidden="true">☰</span> Menu
         </button>
@@ -42,6 +57,7 @@
   </header>
 
   <div class="container">
+    <!-- Breadcrumbs: shows where you are (Home › page) -->
     <nav class="breadcrumbs" aria-label="Breadcrumbs">
       <ol>
         <li><a href="index.html">Home</a></li>
@@ -49,8 +65,9 @@
       </ol>
     </nav>
 
-    <!-- 3-column grid: local menu | content | sidebar -->
+    <!-- Page grid: local nav, main and aside, placed with grid-template-areas (layout.css) -->
     <div class="page">
+      <!-- Local menu: links that jump to each section of this page -->
       <nav class="local-menu" aria-label="On this page">
         <h2>On this page</h2>
         <ul>
@@ -63,12 +80,15 @@
         </ul>
       </nav>
 
+      <!-- Main content of the page -->
       <main id="content">
         <article>
           <h1>History of Segovia</h1>
 
           <section id="origins">
             <h2>Origins</h2>
+
+            <!-- First letter of the paragraph bigger (drop cap) -->
             <p class="drop-cap">
               Long before the Romans, the hill between the Eresma and Clamores rivers was already
               inhabited by Celtiberian peoples, the Arevaci. Its high, easily defended position
@@ -78,6 +98,8 @@
 
           <section id="roman-era">
             <h2>Roman era</h2>
+
+            <!-- Image on the right with the text flowing around it -->
             <figure class="floating">
               <img src="img/history/old-aqueduct.jpg" alt="Historic sepia photograph of the Segovia Aqueduct above a busy square">
               <figcaption>Historic photograph of the Aqueduct (source: Wikimedia Commons)</figcaption>
@@ -91,12 +113,15 @@
               destroyed in 1072 and rebuilt in the 15th century, and the aqueduct kept supplying
               Segovia with water until 1973.
             </p>
+
+            <!-- Stops the text from wrapping around the image -->
             <div class="clear"></div>
           </section>
 
           <section id="middle-ages">
             <h2>Middle Ages</h2>
-            <!-- Long text in two columns (column-count, Unit 3) -->
+
+            <!-- The text is split into two columns, like a newspaper -->
             <div class="text-columns">
               <p>
                 After the Reconquista, Segovia enjoyed a golden age thanks to the wool trade. Many
@@ -130,13 +155,16 @@
               Antonio Machado's book <cite>Nuevas canciones</cite> was published in
               <time datetime="1924">1924</time>, while the poet was living in Segovia.
             </p>
-            <!-- The author goes in figcaption, outside the blockquote -->
+
+            <!-- Quote by Antonio Machado with its author underneath -->
             <figure class="quote">
               <blockquote lang="es" cite="https://es.wikisource.org/wiki/Proverbios_y_cantares_(Nuevas_canciones)">
                 <p>Despacito y buena letra:<br>
                 el hacer las cosas bien<br>
                 importa más que el hacerlas.</p>
               </blockquote>
+
+              <!-- English translation of the Spanish quote -->
               <p>"Slowly and with neat handwriting: / doing things well / matters more than doing them." (English translation)</p>
               <figcaption>Antonio Machado, "Proverbios y cantares" XXIV, <cite>Nuevas canciones</cite> (1924)</figcaption>
             </figure>
@@ -144,6 +172,8 @@
 
           <section id="notable-people">
             <h2>Notable people</h2>
+
+            <!-- List of people: name (dt) and description (dd) -->
             <dl class="definitions">
               <dt>Domingo de Soto (1494–1560)</dt>
               <dd>Theologian and jurist born in Segovia, a leading figure of the School of Salamanca.</dd>
@@ -164,12 +194,14 @@
         </article>
       </main>
 
+      <!-- Side box with extra information -->
       <aside class="sidebar" aria-label="Additional information">
         <section>
           <h2>Did you know…?</h2>
           <p>The granite blocks of the Aqueduct hold together without any mortar at all.</p>
         </section>
         <section>
+          <!-- Most important dates in Segovia's history -->
           <h2>Timeline</h2>
           <ul>
             <li><time datetime="0100">1st–2nd c.</time>: Aqueduct</li>
@@ -182,12 +214,16 @@
     </div>
   </div>
 
+  <!-- Shared site footer: identical on every page -->
   <footer class="site-footer">
     <div class="container">
+      <!-- Short description of the website -->
       <section>
         <h2>Discover Segovia</h2>
         <p>An unofficial presentation of Segovia made as an academic project.</p>
       </section>
+
+      <!-- Links to all pages, repeated at the bottom -->
       <section>
         <h2>Navigation</h2>
         <ul>
@@ -200,6 +236,8 @@
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </section>
+
+      <!-- Address and phone of the tourist office -->
       <section>
         <h2>Tourist Office</h2>
         <address>
@@ -208,6 +246,8 @@
           <a href="tel:+34921466720">921 466 720</a>
         </address>
       </section>
+
+      <!-- Copyright and authors -->
       <p class="credits">&copy; 2026 Team Álvaro Mercado, Rubén Granados &amp; Carlos Castro · ITW Project · Image credits in the README</p>
     </div>
   </footer>

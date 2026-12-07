@@ -1,10 +1,8 @@
-/* =========================================================
-   components.css – hero, cards, gallery, tables,
-   form and effects (Units 3, 5 and 8)
-   ========================================================= */
+/* components.css – hero, buttons, cards, gallery, figures, tables and form */
 
-/* ---------- Hero (landing) ---------- */
-/* On the home page <main> takes the full width, without the white "box" */
+
+/* ---------- Hero ---------- */
+/* On the home page the content has no white box */
 main.home {
   padding: 0;
   background-color: transparent;
@@ -12,8 +10,7 @@ main.home {
   border-radius: 0;
 }
 
-/* Layers, from back to front: background image (only visible if the video
-   cannot play) → video → dark overlay (::before) → text */
+/* Big banner; the photo is shown if the video cannot play */
 .hero {
   position: relative;
   min-height: 70vh;
@@ -29,6 +26,7 @@ main.home {
   background-color: var(--color-tile-dark);
 }
 
+/* The video fills the whole banner without stretching */
 .hero-video {
   position: absolute;
   top: 0;
@@ -42,7 +40,7 @@ main.home {
   z-index: 0;
 }
 
-/* Dark semi-transparent layer between the video and the text, for contrast */
+/* Dark layer over the video so the white text is easy to read */
 .hero::before {
   content: "";
   position: absolute;
@@ -54,6 +52,7 @@ main.home {
   z-index: 1;
 }
 
+/* Text placed above the video and the dark layer */
 .hero-text {
   position: relative;
   z-index: 2;
@@ -61,6 +60,7 @@ main.home {
   animation: fade-in 1.2s ease-out;
 }
 
+/* Big white title with a shadow */
 .hero h1 {
   color: var(--color-white);
   font-size: clamp(2.2rem, 6vw, 4rem);
@@ -73,20 +73,20 @@ main.home {
   margin-bottom: var(--gap-lg);
 }
 
-/* Entrance animation (Unit 8: @keyframes) */
+/* Animation: the text fades in and moves up */
 @keyframes fade-in {
   from { opacity: 0; transform: translateY(30px); }
   to   { opacity: 1; transform: translateY(0); }
 }
 
-/* Respect users who prefer reduced motion (Unit 8) */
+/* If the user has turned on "reduce motion", remove animations */
 @media (prefers-reduced-motion: reduce) {
   .hero-text { animation: none; }
 
-  /* Show the Aqueduct photo as a still background.
-     The darkening comes from .hero::before. */
+  /* Hide the video and show the still photo instead */
   .hero-video { display: none; }
 }
+
 
 /* ---------- Buttons ---------- */
 .button,
@@ -107,6 +107,7 @@ button {
 .button:link,
 .button:visited { color: var(--color-white); }
 
+/* When the mouse is over the button it gets darker and moves up a bit */
 .button:hover,
 .button:focus,
 button:hover,
@@ -116,19 +117,20 @@ button:focus {
   text-decoration: none;
 }
 
-/* Small variant for cards ("Read more"): same look as .button, smaller size */
+/* Smaller version of the button, used in the cards */
 .button-small {
   padding: 0.4rem 0.9rem;
   font-size: 0.9rem;
 }
 
-/* Visible focus ring for keyboard users */
+/* Visible outline when the element is selected with the keyboard */
 .button-small:focus-visible {
-  outline: 3px solid var(--color-tile-dark);   /* 9.3:1 against the white card */
+  outline: 3px solid var(--color-tile-dark);
   outline-offset: 2px;
 }
 
-/* ---------- Home page sections ---------- */
+
+/* ---------- Home sections ---------- */
 .block {
   padding: 2.5rem 0;
 }
@@ -143,10 +145,11 @@ button:focus {
   margin-top: 0;
 }
 
-/* ---------- Cards (Flexbox / Grid, Unit 7) ---------- */
+
+/* ---------- Cards ---------- */
 .cards {
   display: grid;
-  /* min(): never wider than the container on very narrow screens */
+  /* As many columns as fit on the screen (fewer on mobile) */
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: var(--gap-lg);
 }
@@ -160,6 +163,7 @@ button:focus {
   flex-direction: column;
 }
 
+/* All card images have the same height and are cropped to fit */
 .card img {
   width: 100%;
   height: 180px;
@@ -175,7 +179,8 @@ button:focus {
   margin-top: 0;
 }
 
-/* ---------- Gallery with effects (Unit 8) ---------- */
+
+/* ---------- Gallery ---------- */
 .gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(var(--card-min-width), 1fr));
@@ -188,6 +193,7 @@ button:focus {
   border-radius: var(--radius);
 }
 
+/* Faded sepia look; transition animates filter and transform on hover */
 .gallery img {
   width: 100%;
   height: 200px;
@@ -196,12 +202,14 @@ button:focus {
   transition: filter 0.4s ease, transform 0.4s ease;
 }
 
+/* Hover: full colour and zoom; overflow: hidden on the figure clips the zoom */
 .gallery figure:hover img {
   filter: none;
   transform: scale(1.08);
 }
 
-/* ---------- Figures inside the text ---------- */
+
+/* ---------- Figures ---------- */
 figure {
   margin: var(--gap-lg) 0;
 }
@@ -213,17 +221,19 @@ figcaption {
   font-style: italic;
 }
 
-/* Floating image with text wrapped around it (Unit 5: float) */
+/* Image on the right with the text flowing around it */
 .floating {
   float: right;
   width: 40%;
   margin: 0 0 1rem var(--gap-lg);
 }
 
+/* Stops the text from wrapping around the image */
 .clear {
   clear: both;
 }
 
+/* On mobile the image takes the full width instead */
 @media only screen and (max-width: 767px) {
   .floating {
     float: none;
@@ -232,7 +242,8 @@ figcaption {
   }
 }
 
-/* ---------- Text in columns (Unit 3: column-count) ---------- */
+
+/* ---------- Text columns ---------- */
 .text-columns {
   column-count: 1;
   column-gap: 2rem;
@@ -243,7 +254,7 @@ figcaption {
   .text-columns { column-count: 2; }
 }
 
-/* Drop cap (Unit 5: ::first-letter) */
+/* ::first-letter enlarges the first letter of a .drop-cap paragraph */
 .drop-cap::first-letter {
   float: left;
   font-family: var(--font-headings);
@@ -253,14 +264,17 @@ figcaption {
   color: var(--color-tile);
 }
 
-/* ---------- Section highlighted when reached via anchor (:target) ---------- */
+
+/* ---------- Highlight the section you jump to ---------- */
+/* :target outlines the section whose id is in the URL, e.g. after a local menu link */
 main section:target, main article:target {
   outline: 3px solid var(--color-stone);
   outline-offset: 0.5rem;
   border-radius: var(--radius);
 }
 
-/* ---------- details / summary ---------- */
+
+/* ---------- Collapsible blocks ---------- */
 details {
   margin: 1rem 0;
   padding: 0.75rem 1rem;
@@ -278,7 +292,8 @@ details[open] summary {
   margin-bottom: 0.5rem;
 }
 
-/* ---------- Definition list (notable people) ---------- */
+
+/* ---------- Notable people list ---------- */
 dl.definitions dt {
   font-weight: bold;
   color: var(--color-tile-dark);
@@ -289,9 +304,10 @@ dl.definitions dd {
   margin-left: var(--gap-lg);
 }
 
-/* ---------- Data tables (Units 2 and 5) ---------- */
+
+/* ---------- Tables ---------- */
 .table-scroll {
-  overflow-x: auto;            /* on mobile the table scrolls, not the page */
+  overflow-x: auto;            /* the table scrolls sideways on small screens */
 }
 
 table {
@@ -317,29 +333,34 @@ thead th {
   color: var(--color-white);
 }
 
-/* Row headers (first column): same look as the other cells */
+/* Row titles in normal weight, like the other cells */
 tbody th {
   font-weight: normal;
 }
 
+/* nth-child(even): zebra stripes make long rows easier to follow */
 tbody tr:nth-child(even) {
   background-color: var(--color-light);
 }
 
+/* Highlight the row under the mouse */
 tbody tr:hover {
   background-color: var(--color-stone-light);
 }
 
+/* Space between the addresses on the contact page */
 #office address + address {
   margin-top: 1.25rem;
 }
 
-/* ---------- Form (Unit 2 and form pseudo-classes) ---------- */
+
+/* ---------- Form ---------- */
 form fieldset {
   border: 1px solid var(--color-stone);
   border-radius: var(--radius);
   padding: 1rem var(--gap-lg);
   margin-bottom: var(--gap-lg);
+  min-width: 0;
 }
 
 form legend {
@@ -348,6 +369,7 @@ form legend {
   padding: 0 0.5rem;
 }
 
+/* Each field: label on top, input below */
 .field {
   display: flex;
   flex-direction: column;
@@ -364,7 +386,7 @@ form legend {
   margin-right: 1rem;
 }
 
-/* Radio group: a fieldset + legend that looks like a plain form row */
+/* Radio button group without the default box */
 .radio-group {
   border: 0;
   padding: 0;
@@ -379,6 +401,7 @@ form legend {
   padding: 0;
 }
 
+/* Common style for text boxes, lists and the message area */
 input[type="text"],
 input[type="email"],
 input[type="tel"],
@@ -386,12 +409,13 @@ input[type="date"],
 select,
 textarea {
   padding: 0.6rem;
-  border: 1px solid var(--color-border-input);   /* 3.9:1 against white (WCAG AA for UI: 3:1) */
+  border: 1px solid var(--color-border-input);
   border-radius: var(--radius);
   font-family: inherit;
   font-size: 1rem;
 }
 
+/* Terracotta outline on the field that has focus */
 input:focus,
 select:focus,
 textarea:focus {
@@ -399,19 +423,23 @@ textarea:focus {
   border-color: var(--color-tile);
 }
 
+/* Green border when a required field is filled in correctly */
 input:required:valid {
   border-color: #3c8d40;
 }
 
+/* :invalid only after typing (:not(:placeholder-shown)), so empty fields are not marked as errors */
 input:not(:placeholder-shown):invalid {
   border-color: #c0392b;
   background-color: #fdecea;
 }
 
+/* Example text inside empty fields */
 ::placeholder {
   color: #73685e;
   font-style: italic;
 }
+
 
 /* ---------- Map ---------- */
 .map iframe {
@@ -421,13 +449,15 @@ input:not(:placeholder-shown):invalid {
   border-radius: var(--radius);
 }
 
-/* ---------- External links with an icon (attribute selector) ---------- */
+
+/* ---------- External links (↗ icon) ---------- */
 main a[href^="http"]::after {
   content: " ↗";
   font-size: 0.8em;
 }
 
-/* ---------- Rating bars (<meter>) in the site colours ---------- */
+
+/* ---------- Ratings ---------- */
 meter {
   width: 160px;
   height: 0.8rem;

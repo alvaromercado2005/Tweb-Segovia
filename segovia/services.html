@@ -1,30 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Page settings: text encoding, mobile-friendly width and description for search engines -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Where to stay and eat in Segovia: accommodation, restaurants and traditional food.">
   <title>Eat &amp; sleep | Discover Segovia</title>
+
+  <!-- Small icon shown in the browser tab -->
   <link rel="icon" href="img/logo.png" type="image/png">
+
+  <!-- Load the fonts from Google Fonts (Cinzel for titles, Lora for text) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Lora:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet">
+
+  <!-- Our CSS files; print.css is only used when the page is printed -->
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/print.css" media="print">
+
+  <!-- Mobile menu script; defer runs it after the HTML has been parsed -->
   <script src="js/menu.js" defer></script>
 </head>
 <body>
+  <!-- Hidden link that lets keyboard users jump straight to the content -->
   <a href="#content" class="sr-only">Skip to main content</a>
 
+  <!-- Shared site header: identical on every page except for aria-current -->
   <header class="site-header">
     <div class="container">
+      <!-- Logo and site name; clicking them goes to the home page -->
       <a href="index.html" class="logo">
         <img src="img/logo.png" alt="" width="44" height="44">
         <span>Discover Segovia</span>
       </a>
+
+      <!-- Main navigation; aria-current="page" marks the page being viewed -->
       <nav class="main-menu" aria-label="Main menu">
+        <!-- ☰ button that opens the menu; only shown on mobile -->
         <button class="menu-toggle" aria-expanded="false" aria-controls="main-menu-list">
           <span aria-hidden="true">☰</span> Menu
         </button>
@@ -42,6 +57,7 @@
   </header>
 
   <div class="container">
+    <!-- Breadcrumbs: shows where you are (Home › page) -->
     <nav class="breadcrumbs" aria-label="Breadcrumbs">
       <ol>
         <li><a href="index.html">Home</a></li>
@@ -49,7 +65,9 @@
       </ol>
     </nav>
 
+    <!-- Page grid: local nav, main and aside, placed with grid-template-areas (layout.css) -->
     <div class="page">
+      <!-- Local menu: links that jump to each section of this page -->
       <nav class="local-menu" aria-label="On this page">
         <h2>On this page</h2>
         <ul>
@@ -59,13 +77,18 @@
         </ul>
       </nav>
 
+      <!-- Main content of the page -->
       <main id="content">
         <h1>Eat &amp; sleep</h1>
+
+        <!-- Wide image under the page title -->
         <figure class="page-banner">
           <img src="img/services/Plaza_mayor.webp" alt="Façade of Segovia City Hall on Plaza Mayor, with café tables in front">
         </figure>
         <section id="food">
           <h2>Traditional food</h2>
+
+          <!-- Cards with typical dishes -->
           <div class="cards">
             <article class="card">
               <img src="img/services/Cochinillo_Asado_Segoviano.jpg" alt="Three roast suckling pigs on a tray, one being cut with a plate">
@@ -93,6 +116,8 @@
 
         <section id="restaurants">
           <h2>Where to eat</h2>
+
+          <!-- Cards with places to eat -->
           <div class="cards">
             <article class="card">
               <img src="img/services/restaurant-2.jpg" alt="Entrance to Casa Duque restaurant on Calle Cervantes">
@@ -107,6 +132,8 @@
               <div class="card-body">
                 <h3>Mesón de Cándido</h3>
                 <p>Traditional Segovian restaurant at the foot of the Aqueduct.</p>
+
+                <!-- Rating shown as a bar (meter) from 0 to 5 -->
                 <p><a href="https://www.tripadvisor.es/Restaurant_Review-g187494-d1054985-Reviews-Meson_de_Candido-Segovia_Province_of_Segovia_Castile_and_Leon.html">Tripadvisor rating</a>: <meter min="0" max="5" value="4">4 out of 5</meter> 4/5 (checked December 2026)</p>
                 <p><a href="https://www.turismodesegovia.com/es/gastronomia/meson-de-candido">Restaurant details</a></p>
               </div>
@@ -124,6 +151,8 @@
 
         <section id="accommodation">
           <h2>Accommodation</h2>
+
+          <!-- Table wrapper: on small screens the table scrolls sideways -->
           <div class="table-scroll">
             <table>
               <caption>Accommodation listed by Segovia Tourism</caption>
@@ -145,6 +174,7 @@
         </section>
       </main>
 
+      <!-- Side box with extra information -->
       <aside class="sidebar" aria-label="Additional information">
         <section>
           <h2>Book early</h2>
@@ -158,12 +188,16 @@
     </div>
   </div>
 
+  <!-- Shared site footer: identical on every page -->
   <footer class="site-footer">
     <div class="container">
+      <!-- Short description of the website -->
       <section>
         <h2>Discover Segovia</h2>
         <p>An unofficial presentation of Segovia made as an academic project.</p>
       </section>
+
+      <!-- Links to all pages, repeated at the bottom -->
       <section>
         <h2>Navigation</h2>
         <ul>
@@ -176,6 +210,8 @@
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </section>
+
+      <!-- Address and phone of the tourist office -->
       <section>
         <h2>Tourist Office</h2>
         <address>
@@ -184,6 +220,8 @@
           <a href="tel:+34921466720">921 466 720</a>
         </address>
       </section>
+
+      <!-- Copyright and authors -->
       <p class="credits">&copy; 2026 Team Álvaro Mercado, Rubén Granados &amp; Carlos Castro · ITW Project · Image credits in the README</p>
     </div>
   </footer>
